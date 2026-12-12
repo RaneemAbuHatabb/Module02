@@ -1,0 +1,39 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing | €2,205.40 | €2,212.10 | €2,308.60 | €6,726.10 |
+| Food | €560.25 | €806.40 | €559.50 | €1,926.15 |
+| Leisure | €266.50 | €144.10 | €194.10 | €604.70 |
+| Transport | €164.40 | €208.80 | €164.40 | €537.60 |
+| Subscriptions | €165.97 | €165.97 | €198.96 | €530.90 |
+| Insurance | €134.00 | €134.00 | €134.00 | €402.00 |
+| Shopping / Other | €0.00 | €240.00 | €54.90 | €294.90 |
+| Total | €3,496.52 | €3,911.37 | €3,614.46 | €11,022.35 |
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| 2 months ago, Day 14 | CARD HYP... (Hypermarket) | -132.40 | Duplicate charge: identical €132.40 card transaction debited twice on the same day. |
+| Every month, Day 12 | DD STREAM... (Streaming) | -12.99 / -15.99 | Duplicate subscription: billed twice on the 12th every month (€12.99 x 2, increasing to €15.99 + €12.99 last month). |
+| Last month, Day 14 | DD GALAC... (Galactic Sub) | -29.99 | Unexpected new recurring direct debit appeared last month without prior history. |
+| 3 months ago, Day 19 | CARD MILL... (Milliways Restaurant) | -186.00 | Unusually high single dining charge compared to typical €34.50–€72.00 restaurant/cafe outings. |
+| 2 months ago, Day 3 | CARD LITTI... (Boutique / Retail) | -240.00 | Outlier one-off retail expense driving a spike in monthly discretionary spending. |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel duplicate Streaming subscription (keep one €12.99 plan, drop the €15.99 duplicate) | €15.99 × 12 months | €191.88 |
+| Cancel Light City local transport pass (`CARD LIGH...` €96.00/mo) & local gym (`DD ZAPHO...` €45.00/mo) no longer needed after moving to Magrathea | (€96.00 + €45.00) × 12 months | €1,692.00 |
+| Reduce rent & utilities by moving to Magrathea (€1,650.00 all-in vs. €2,242.03/mo current average for Vogsphere rent, Light City water, power, and local tax) | (€2,242.03 − €1,650.00) × 12 months | €7,104.36 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650.00 | Fixed Magrathea rent including all utility charges (replaces €2,050 rent + Light City water/power/council charges) |
+| Food | 600.00 | Baseline grocery & bakery budget (~€560/mo excluding the €132.40 duplicate charge) |
+| Leisure | 180.00 | Aligned with 3-month average (€201.57/mo) for dining, cinema, and outings |
+| Subscriptions | 140.00 | Retains Subetha Telecom (€85), 1 Streaming (€12.99), Babel Fish (€9.99), and Galactic (€29.99); drops duplicate streaming (€15.99) & Light City gym (€45) |
+| Insurance | 134.00 | Unchanged Vogon (€42) & Towel (€38 + €54) policies |
+| Transport | 80.00 | Fuel only (~€68.40–€112.80/mo); removes €96.00 Light City transit pass |
+| Shopping / Misc | 100.00 | Buffer for household items & moving adjustments |
+| Total | 2,884.00 | Leaves €3,116.00/mo net savings on €6,000.00 combined household salary (€730.45/mo lower spend than Light City average) |
